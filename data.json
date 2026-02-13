@@ -1,0 +1,58 @@
+
+{
+  "filieres": [
+    { "id": 1, "code": "SVT", "nom": "Sciences de la Vie et de la Terre", "description": "Étude du vivant et de la planète.", "active": true, "nb_ues": 12, "created_at": "2024-01-15T10:00:00Z" },
+    { "id": 2, "code": "SFA", "nom": "Sciences Fondamentales et Appliquées", "description": "Physique, Chimie, Mathématiques.", "active": true, "nb_ues": 15, "created_at": "2024-01-15T10:00:00Z" }
+  ],
+  "niveaux": [
+    { "id": 1, "code": "L1", "nom": "Licence 1", "ordre": 1, "active": true, "created_at": "2024-01-15T10:00:00Z" },
+    { "id": 2, "code": "L2", "nom": "Licence 2", "ordre": 2, "active": true, "created_at": "2024-01-15T10:00:00Z" }
+  ],
+  "ues": [
+    { "id": 1, "code": "BIO101", "nom": "Biologie Cellulaire", "filiere": 1, "filiere_nom": "SVT", "niveau": 1, "niveau_nom": "Licence 1", "credits": 6, "active": true, "nb_sujets": 5 },
+    { "id": 2, "code": "MAT101", "nom": "Mathématiques de base", "filiere": 2, "filiere_nom": "SFA", "niveau": 1, "niveau_nom": "Licence 1", "credits": 4, "active": true, "nb_sujets": 3 }
+  ],
+  "annees": [
+    { "id": 1, "code": "2023-2024", "annee_debut": 2023, "annee_fin": 2024, "active": true, "nb_sujets": 150, "created_at": "2023-09-01T08:00:00Z" },
+    { "id": 2, "code": "2022-2023", "annee_debut": 2022, "annee_fin": 2023, "active": false, "nb_sujets": 340, "created_at": "2022-09-01T08:00:00Z" }
+  ],
+  "sujets": [
+    { 
+      "id": 1, 
+      "titre": "Examen de Biologie Cellulaire 2023", 
+      "type": "EXAMEN", 
+      "ue": 1, 
+      "ue_code": "BIO101", 
+      "ue_nom": "Biologie Cellulaire", 
+      "filiere_nom": "SVT", 
+      "niveau_nom": "Licence 1", 
+      "annee": "2023-2024", 
+      "annee_academique": 1, 
+      "nb_telechargements": 120, 
+      "nb_vues": 450, 
+      "visible": true, 
+      "date_ajout": "2023-06-12T14:30:00Z" 
+    }
+  ],
+  "statistics": {
+    "history": [
+      { "year": "2020", "downloads": 1200, "views": 5000 },
+      { "year": "2021", "downloads": 2100, "views": 8200 },
+      { "year": "2022", "downloads": 3400, "views": 12000 },
+      { "year": "2023", "downloads": 5800, "views": 19500 },
+      { "year": "2024", "downloads": 2300, "views": 9000 }
+    ],
+    "trends": {
+      "sujets": 12.5,
+      "publics": 4.8,
+      "downloads": -2.1,
+      "views": 18.2
+    },
+    "daily": {
+      "views": 1402,
+      "downloads_weekly": 428,
+      "conversion_rate": 32.5,
+      "active_sessions": 84
+    }
+  }
+}
